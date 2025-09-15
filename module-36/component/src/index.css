@@ -1,0 +1,20 @@
+.mainDiv {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+}
+.student {
+  border: 2px solid rebeccapurple;
+  padding: 20px 150px;
+  margin: 10px;
+}
+.box {
+  padding: 30px;
+  border: 2px solid red;
+  margin: 10px;
+  width: 100px;
+  font-size: 20px;
+  font-weight: bold;
+}
