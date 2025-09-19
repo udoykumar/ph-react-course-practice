@@ -1,6 +1,15 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 .appMaxWidth {
   max-width: 1200px;
   margin: 0 auto;
+}
+.grand-div {
+  background-color: #17313e;
+  color: white;
 }
 
 .countries {

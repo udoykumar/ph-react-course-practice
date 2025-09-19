@@ -21,15 +21,17 @@ const Country = ({ country, handleVisitedCountries, handleVisitedFlags }) => {
         Area: {country.area.area}{" "}
         {country.area.area > 30000 ? "Big Country" : "Small Country"}{" "}
       </p>
-      <button onClick={handleVisited} className="btn">
-        {visited ? "Visited" : "Not Visited"}
-      </button>
-      <button
-        onClick={() => handleVisitedFlags(country.flags.flags.png)}
-        className="btn"
-      >
-        Visited Flags
-      </button>
+      <div className="button">
+        <button onClick={handleVisited} className="btn">
+          {visited ? "Visited" : "Not Visited"}
+        </button>
+        <button
+          onClick={() => handleVisitedFlags(country.flags.flags.png)}
+          className="btn"
+        >
+          Visited Flags
+        </button>
+      </div>
     </div>
   );
 };

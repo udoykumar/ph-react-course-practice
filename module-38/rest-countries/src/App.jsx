@@ -7,10 +7,12 @@ const countriesPromise = fetch(
 
 const App = () => {
   return (
-    <div className="appMaxWidth">
-      <Suspense fallback={<p>udoy</p>}>
-        <Countries countriesPromise={countriesPromise}></Countries>
-      </Suspense>
+    <div className="grand-div">
+      <div className="appMaxWidth">
+        <Suspense fallback={<p>udoy</p>}>
+          <Countries countriesPromise={countriesPromise}></Countries>
+        </Suspense>
+      </div>
     </div>
   );
 };

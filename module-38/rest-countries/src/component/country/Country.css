@@ -3,6 +3,7 @@
   padding: 10px;
   margin: 10px 0;
   box-shadow: 1px 1px 2px #000;
+  background-color: #1d2d44;
 }
 .countryContainer img {
   width: 100%;
@@ -11,14 +12,17 @@
   border-radius: 10px;
 }
 .btn {
-  width: 100%;
   padding: 10px 10px;
   border: none;
   border-radius: 10px;
-  background-color: aquamarine;
+  background-color: #d7e3fc;
   color: black;
   font-weight: bold;
   margin: 5px 0;
+}
+.button {
+  display: flex;
+  justify-content: space-between;
 }
 
 .country-visited {
