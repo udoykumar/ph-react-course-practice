@@ -1,0 +1,26 @@
+.countryContainer {
+  border-radius: 10px;
+  padding: 10px;
+  margin: 10px 0;
+  box-shadow: 1px 1px 2px #000;
+}
+.countryContainer img {
+  width: 100%;
+  height: 200px;
+  background-size: cover;
+  border-radius: 10px;
+}
+.btn {
+  width: 100%;
+  padding: 10px 10px;
+  border: none;
+  border-radius: 10px;
+  background-color: aquamarine;
+  color: black;
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+.country-visited {
+  background-color: rgb(96, 198, 224);
+}
