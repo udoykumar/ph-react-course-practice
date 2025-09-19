@@ -20,7 +20,7 @@ const Countries = ({ countriesPromise }) => {
   // console.log(countries);
   return (
     <div>
-      <h1>in the Countries {countries.length} </h1>
+      <h1> Countries {countries.length} </h1>
       <h3>Total country:{visitedCountries.length} </h3>
       <h3>Total flag: {visitedFlags.length}</h3>
       <div className="show-flag">
@@ -30,7 +30,7 @@ const Countries = ({ countriesPromise }) => {
       </div>
       <ol>
         {visitedCountries.map((country) => (
-          <li key={country.cca3.cca3}>{country?.name.common}</li>
+          <li key={country.cca3.cca3}>{country?.name.official}</li>
         ))}
       </ol>
       <div className="countries">

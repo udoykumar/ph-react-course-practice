@@ -8,7 +8,6 @@ const countriesPromise = fetch(
 const App = () => {
   return (
     <div className="appMaxWidth">
-      <h1>React world on the go</h1>
       <Suspense fallback={<p>udoy</p>}>
         <Countries countriesPromise={countriesPromise}></Countries>
       </Suspense>
