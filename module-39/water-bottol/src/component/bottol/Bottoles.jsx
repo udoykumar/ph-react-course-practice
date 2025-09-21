@@ -1,4 +1,5 @@
-import React, { use, useState } from "react";
+import React, { use, useEffect, useState } from "react";
+import { addToStoreCart, getStoreCart } from "../../utilities/Localstorage";
 
 const Bottoles = ({ bottlesPromise }) => {
   const [cart, setCart] = useState([]);
@@ -7,6 +8,10 @@ const Bottoles = ({ bottlesPromise }) => {
   const handleAddToCart = (bottol) => {
     const newCart = [...cart, bottol];
     setCart(newCart);
+
+    // save the bottole id in the storage
+
+    addToStoreCart(bottol.id);
     // handleImg(bottol.img);
   };
   // const handleImg = (image) => {
@@ -16,10 +21,21 @@ const Bottoles = ({ bottlesPromise }) => {
   //   setCartImg(newImg);
   // };
   const bottles = use(bottlesPromise);
-  // console.log(bottles);
+
+  useEffect(() => {
+    const storedcartId = getStoreCart();
+    const storedCart = [];
+    for (const id of storedcartId) {
+      const cartBottle = bottles.find((bottle) => bottle.id === id);
+      if (cartBottle) {
+        storedCart.push(cartBottle);
+      }
+    }
+    setCart(storedCart);
+  }, [bottles]);
   return (
     <div>
-      <h1>Bottol List</h1>
+      <h1>Bottol List {bottles.length}</h1>
       <h3>Cart: {cart.length}</h3>
       {/* <div className="img-container">
         {cartImg.map((img, ind) => (
@@ -41,12 +57,4 @@ const Bottoles = ({ bottlesPromise }) => {
     </div>
   );
 };
-
-// approx_price_usd: 22.99;
-// brand: "Simple Modern";
-// capacity_ml: 710;
-// id: 10;
-// image_page: "https://www.simplemodern.com/collections/water-bottles";
-// material: "Stainless steel, vacuum insulated";
-// name: "Simple Modern Summit / Classic";
 export default Bottoles;
