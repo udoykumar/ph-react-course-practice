@@ -18,7 +18,14 @@ const addItemToCartLocalstorage = (id) => {
   saveCartToLocalStorage(cart);
 };
 
+const removeFrom = (id) => {
+  const storedCart = getCartFormLocalStorage();
+  const remainingCart = storedCart.filter((storedId) => storedId != id);
+  saveCartToLocalStorage(remainingCart);
+};
+
 export {
   getCartFormLocalStorage as getStoreCart,
   addItemToCartLocalstorage as addToStoreCart,
+  removeFrom as removeFromCart,
 };

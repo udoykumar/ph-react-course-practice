@@ -1,0 +1,13 @@
+.cart-img {
+  width: 100px;
+  border-radius: 10px;
+}
+.cart-container {
+  display: flex;
+  gap: 19px;
+  margin: 10px 0;
+  background-color: rgb(233, 179, 113);
+  padding: 10px 10px;
+  width: 30%;
+  overflow: auto;
+}

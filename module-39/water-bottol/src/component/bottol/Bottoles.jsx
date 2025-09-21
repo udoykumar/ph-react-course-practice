@@ -1,5 +1,10 @@
 import React, { use, useEffect, useState } from "react";
-import { addToStoreCart, getStoreCart } from "../../utilities/Localstorage";
+import {
+  addToStoreCart,
+  getStoreCart,
+  removeFromCart,
+} from "../../utilities/Localstorage";
+import Cart from "../cart/Cart";
 
 const Bottoles = ({ bottlesPromise }) => {
   const [cart, setCart] = useState([]);
@@ -13,6 +18,11 @@ const Bottoles = ({ bottlesPromise }) => {
 
     addToStoreCart(bottol.id);
     // handleImg(bottol.img);
+  };
+  const handleRemoveFromCart = (id) => {
+    const remainingCart = cart.filter((bottle) => bottle.id != id);
+    setCart(remainingCart);
+    removeFromCart();
   };
   // const handleImg = (image) => {
   //   console.log(image);
@@ -37,6 +47,7 @@ const Bottoles = ({ bottlesPromise }) => {
     <div>
       <h1>Bottol List {bottles.length}</h1>
       <h3>Cart: {cart.length}</h3>
+      <Cart cart={cart} handleRemoveFromCart={handleRemoveFromCart}></Cart>
       {/* <div className="img-container">
         {cartImg.map((img, ind) => (
           <img width={100} key={ind} src={img} />
