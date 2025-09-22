@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "assignment_name": "React Basics Project",
+    "description": "Build a simple React app that displays a list of items and allows adding new ones.",
+    "instructor_name": "John Doe",
+    "deadline": "2025-10-01",
+    "priority": "High",
+    "status": "Pending"
+  },
+  {
+    "id": 2,
+    "assignment_name": "JavaScript Functions",
+    "description": "Write functions to handle array filtering, mapping, and reducing operations.",
+    "instructor_name": "Sarah Smith",
+    "deadline": "2025-10-05",
+    "priority": "Medium",
+    "status": "In Progress"
+  },
+  {
+    "id": 3,
+    "assignment_name": "Database Design",
+    "description": "Create an ER diagram and normalize the tables up to 3NF.",
+    "instructor_name": "Michael Lee",
+    "deadline": "2025-10-10",
+    "priority": "High",
+    "status": "Pending"
+  },
+  {
+    "id": 4,
+    "assignment_name": "CSS Flexbox & Grid",
+    "description": "Design a responsive layout using CSS Flexbox and Grid system.",
+    "instructor_name": "Emily Davis",
+    "deadline": "2025-10-07",
+    "priority": "Low",
+    "status": "Completed"
+  },
+  {
+    "id": 5,
+    "assignment_name": "Node.js API",
+    "description": "Develop a REST API with Express.js and connect it to MongoDB.",
+    "instructor_name": "David Wilson",
+    "deadline": "2025-10-12",
+    "priority": "High",
+    "status": "Pending"
+  }
+]
