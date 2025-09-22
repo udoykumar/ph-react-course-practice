@@ -7,13 +7,13 @@ import Skills from "./component/Skills";
 
 const App = () => {
   return (
-    <div className="text-2xl bg-red-300 ">
-      <div className="max-w-[1200px] mx-auto">
+    <div className=" ">
+      <div className="max-w-[1200px] mx-auto px-6 md:px-10">
         <Header />
-        {/* <Introduction />
-      <Projects />
-      <Skills />
-      <Footer /> */}
+        <Introduction />
+        <Skills />
+        <Projects />
+        {/* <Footer /> */}
       </div>
     </div>
   );
