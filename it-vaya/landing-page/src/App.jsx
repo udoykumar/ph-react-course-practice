@@ -8,12 +8,12 @@ import Skills from "./component/Skills";
 const App = () => {
   return (
     <div className=" ">
-      <div className="max-w-[1200px] mx-auto px-6 md:px-10">
+      <div>
         <Header />
         <Introduction />
         <Skills />
         <Projects />
-        {/* <Footer /> */}
+        <Footer />
       </div>
     </div>
   );

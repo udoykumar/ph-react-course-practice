@@ -2,8 +2,8 @@ import React from "react";
 import skillsData from "../data/skillsData";
 const Skills = () => {
   return (
-    <div>
-      <h2 className="border-b my-9  text-2xl font-bold p-3">Skills</h2>
+    <div id="skill" className="max-w-[1200px] mx-auto px-4">
+      <h2 className="border-b my-9  text-2xl font-bold p-3 px-4">Skills</h2>
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
         {skillsData.map((skill) => (
           <div key={skill.id} className="flex gap-5 ">
