@@ -1,4 +1,4 @@
 @import "tailwindcss";
 .toggle-btn {
-  @apply bg-purple-200 p-3;
+  @apply bg-purple-200 text-purple-500 py-2 px-4 cursor-pointer;
 }
