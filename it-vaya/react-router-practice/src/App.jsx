@@ -4,6 +4,7 @@ import Home from "./component/Home";
 import About from "./component/About";
 import Contact from "./component/Contact";
 import NotFound from "./component/NotFound";
+import Profile from "./component/Profile";
 
 const App = () => {
   return (
@@ -22,7 +23,9 @@ const App = () => {
         </ul>
         <Routes>
           <Route path="/" element={<Home />} />
-          <Route path="about" element={<About />} />
+          <Route path="about" element={<About />}>
+            <Route path="profile" element={<Profile />} />
+          </Route>
           <Route path="contact" element={<Contact />} />
           <Route path="*" element={<NotFound />} />
         </Routes>

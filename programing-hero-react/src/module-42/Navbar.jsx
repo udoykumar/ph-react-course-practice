@@ -37,12 +37,32 @@ const navbar = [
 
 const Navbar = () => {
   const [open, setOpen] = useState(false);
-  const link = navbar.map((menu) => (
-    <li key={menu.id}>
+  const links = navbar.map((menu) => (
+    <li className="hover:bg-amber-100 w-full p-2 " key={menu.id}>
       <a href={menu.path}>{menu.label}</a>
     </li>
   ));
-  return <div></div>;
+  return (
+    <div className="w-screen flex justify-between items-center container mx-auto">
+      <span onClick={() => setOpen(!open)} className="md:hidden text-2xl">
+        {open ? (
+          <X className="md:hidden text-2xl" />
+        ) : (
+          <Menu className="md:hidden text-2xl" />
+        )}
+      </span>
+      <ul
+        className={`md:hidden absolute duration-500 transition-all ease-in-out top-9 ${
+          open ? "left-10" : "-left-100"
+        } bg-amber-400 w-36 rounded-2xl text-2xl`}
+      >
+        {links}
+      </ul>
+      <h2>My Navbar</h2>
+      <ul className="md:flex gap-10 p-2 text-2xl hidden md:block">{links}</ul>
+      <h2>Sign In</h2>
+    </div>
+  );
 };
 
 export default Navbar;
