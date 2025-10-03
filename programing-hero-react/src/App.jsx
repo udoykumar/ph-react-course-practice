@@ -1,22 +1,10 @@
-import React, { Suspense } from "react";
-import Navbar from "./module-42/Navbar";
-import PricingOption from "./module-42/pricingOption";
+import Module42 from "./module-42/Module42";
 
-const pricingPromise = fetch("/pricingData.json").then((res) => res.json());
 const App = () => {
   return (
-    <>
-      <Navbar />
-      <main>
-        <Suspense
-          fallback={
-            <span className="loading loading-spinner loading-xl"></span>
-          }
-        >
-          <PricingOption pricingPromise={pricingPromise} />
-        </Suspense>
-      </main>
-    </>
+    <div>
+      <Module42 />
+    </div>
   );
 };
 
